@@ -1,0 +1,746 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Summer CEO Workbook 2026 — Time-Savvy Mom</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --plum: #1a0825;
+  --plum-card: #220d33;
+  --gold: #c9933a;
+  --gold-light: #e8c07a;
+  --fuchsia: #d4006e;
+  --fuchsia-soft: #e83d8c;
+  --w70: rgba(255,255,255,0.7);
+  --w40: rgba(255,255,255,0.4);
+  --w15: rgba(255,255,255,0.15);
+  --w08: rgba(255,255,255,0.08);
+  --gold-line: rgba(201,147,58,0.25);
+}
+html { scroll-behavior: smooth; }
+body { font-family: 'DM Sans', sans-serif; background: var(--plum); color: #fff; min-height: 100vh; overflow-x: hidden; }
+body::before {
+  content: ''; position: fixed; inset: 0; pointer-events: none; z-index: 0; opacity: 0.055;
+  background-image: radial-gradient(ellipse 32px 24px at 65px 55px, #c9933a 55%, transparent 56%), radial-gradient(ellipse 13px 17px at 46px 40px, #c9933a 60%, transparent 61%), radial-gradient(ellipse 13px 16px at 85px 41px, #c9933a 60%, transparent 61%), radial-gradient(ellipse 28px 21px at 190px 110px, #c9933a 55%, transparent 56%), radial-gradient(ellipse 11px 15px at 173px 96px, #c9933a 60%, transparent 61%), radial-gradient(ellipse 11px 14px at 208px 97px, #c9933a 60%, transparent 61%), radial-gradient(ellipse 30px 22px at 320px 55px, #c9933a 55%, transparent 56%), radial-gradient(ellipse 12px 16px at 303px 40px, #c9933a 60%, transparent 61%), radial-gradient(ellipse 12px 15px at 338px 41px, #c9933a 60%, transparent 61%);
+  background-size: 520px 280px;
+}
+.tab-nav { position: sticky; top: 0; z-index: 100; background: rgba(26,8,37,0.97); backdrop-filter: blur(12px); border-bottom: 1px solid var(--gold-line); display: flex; overflow-x: auto; scrollbar-width: none; padding: 0 0.5rem; }
+.tab-nav::-webkit-scrollbar { display: none; }
+.nav-btn { flex-shrink: 0; padding: 0.85rem 1rem; background: none; border: none; border-bottom: 3px solid transparent; color: var(--w40); font-family: 'DM Sans', sans-serif; font-size: 0.78rem; font-weight: 600; cursor: pointer; transition: all 0.2s; white-space: nowrap; }
+.nav-btn:hover { color: var(--w70); }
+.nav-btn.active { color: var(--gold-light); border-bottom-color: var(--gold); }
+.panel { display: none; min-height: 80vh; position: relative; z-index: 1; }
+.hero { text-align: center; padding: 3rem 1.5rem 2rem; background: linear-gradient(180deg, rgba(212,0,110,0.08) 0%, transparent 100%); border-bottom: 1px solid var(--gold-line); }
+.hero-crown { font-size: 2.2rem; margin-bottom: 0.5rem; }
+.hero h1 { font-family: 'Playfair Display', serif; font-size: clamp(2rem, 6vw, 3.2rem); font-weight: 900; line-height: 1.1; background: linear-gradient(135deg, var(--gold-light) 0%, var(--gold) 40%, var(--fuchsia-soft) 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; margin-bottom: 0.6rem; }
+.hero-sub { font-size: 0.95rem; color: var(--w70); letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 1.2rem; }
+.phase-bar { display: flex; gap: 0.5rem; justify-content: center; flex-wrap: wrap; margin-top: 1rem; }
+.phase-pill { padding: 0.4rem 1rem; border-radius: 999px; font-size: 0.8rem; font-weight: 700; }
+.pp-june { background: rgba(212,0,110,0.2); border: 1px solid rgba(212,0,110,0.5); color: #f472b6; }
+.pp-july { background: rgba(201,147,58,0.2); border: 1px solid rgba(201,147,58,0.5); color: var(--gold-light); }
+.pp-aug  { background: rgba(99,102,241,0.2); border: 1px solid rgba(99,102,241,0.5); color: #a5b4fc; }
+.sw { max-width: 680px; margin: 0 auto; padding: 1.5rem 1rem 3rem; }
+.card { background: var(--plum-card); border: 1px solid var(--gold-line); border-radius: 16px; padding: 1.4rem; margin-bottom: 1.25rem; }
+.card-title { font-family: 'Playfair Display', serif; font-size: 1.1rem; font-weight: 700; color: var(--gold-light); margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+.card-sub { font-size: 0.82rem; color: var(--w40); margin-bottom: 1rem; line-height: 1.5; }
+.phase-card { border-radius: 16px; padding: 1.4rem; margin-bottom: 1rem; }
+.pc-june { background: rgba(212,0,110,0.08); border: 1px solid rgba(212,0,110,0.3); }
+.pc-july { background: rgba(201,147,58,0.08); border: 1px solid rgba(201,147,58,0.3); }
+.pc-aug  { background: rgba(99,102,241,0.08); border: 1px solid rgba(99,102,241,0.3); }
+.phase-label { font-family: 'Playfair Display', serif; font-size: 1.05rem; font-weight: 700; margin-bottom: 0.5rem; }
+.pc-june .phase-label { color: #f472b6; } .pc-july .phase-label { color: var(--gold-light); } .pc-aug .phase-label { color: #a5b4fc; }
+.phase-desc { font-size: 0.85rem; color: var(--w70); line-height: 1.55; }
+textarea, input[type=text] { width: 100%; background: rgba(255,255,255,0.06); border: 1px solid var(--w15); border-radius: 10px; padding: 0.75rem 1rem; color: #fff; font-family: 'DM Sans', sans-serif; font-size: 0.88rem; line-height: 1.5; outline: none; resize: vertical; transition: border-color 0.2s; margin-bottom: 0.75rem; }
+textarea:focus, input[type=text]:focus { border-color: var(--gold); }
+textarea::placeholder, input::placeholder { color: var(--w40); }
+label { display: block; font-size: 0.8rem; font-weight: 600; color: var(--gold-light); margin-bottom: 0.3rem; letter-spacing: 0.03em; }
+.scale-row { margin-bottom: 1rem; }
+.scale-lr { display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.35rem; }
+.scale-name { font-size: 0.85rem; color: var(--w70); font-weight: 500; }
+.scale-val { font-size: 0.85rem; font-weight: 700; color: var(--gold-light); min-width: 28px; text-align: right; }
+input[type=range] { width: 100%; height: 6px; border-radius: 999px; background: var(--w15); outline: none; border: none; margin-bottom: 0; -webkit-appearance: none; cursor: pointer; }
+input[type=range]::-webkit-slider-thumb { -webkit-appearance: none; width: 18px; height: 18px; border-radius: 50%; background: var(--gold); cursor: pointer; box-shadow: 0 0 8px rgba(201,147,58,0.5); }
+.action-step { display: flex; gap: 0.75rem; align-items: flex-start; background: var(--w08); border: 1px solid var(--w15); border-radius: 12px; padding: 0.9rem 1rem; margin-bottom: 0.6rem; cursor: pointer; transition: all 0.2s; user-select: none; }
+.action-step.done-step { background: rgba(201,147,58,0.08); border-color: var(--gold-line); }
+.step-num { width: 28px; height: 28px; border-radius: 50%; background: rgba(201,147,58,0.15); border: 1px solid var(--gold-line); display: flex; align-items: center; justify-content: center; font-size: 0.72rem; font-weight: 700; color: var(--gold-light); flex-shrink: 0; }
+.done-step .step-num { background: var(--gold); color: var(--plum); border-color: var(--gold); }
+.step-title { font-size: 0.88rem; font-weight: 600; color: #fff; margin-bottom: 0.15rem; }
+.step-detail { font-size: 0.78rem; color: var(--w40); line-height: 1.45; }
+.done-step .step-title { text-decoration: line-through; color: var(--w40); }
+.dmo-item { display: flex; align-items: center; gap: 0.75rem; padding: 0.7rem 0; border-bottom: 1px solid var(--w08); cursor: pointer; user-select: none; }
+.dmo-item:last-child { border-bottom: none; }
+.dmo-check { width: 22px; height: 22px; border-radius: 50%; border: 2px solid var(--w15); display: flex; align-items: center; justify-content: center; font-size: 0.65rem; flex-shrink: 0; transition: all 0.2s; }
+.dmo-done .dmo-check { background: var(--fuchsia); border-color: var(--fuchsia); color: #fff; }
+.dmo-done .dmo-label { text-decoration: line-through; color: var(--w40); }
+.dmo-label { font-size: 0.87rem; color: var(--w70); }
+.tool-card { background: var(--w08); border: 1px solid var(--gold-line); border-radius: 14px; padding: 1.1rem; margin-bottom: 0.75rem; }
+.tool-header { display: flex; align-items: flex-start; gap: 0.75rem; margin-bottom: 0.6rem; }
+.tool-icon { font-size: 1.4rem; flex-shrink: 0; }
+.tool-name { font-weight: 700; font-size: 0.92rem; color: #fff; margin-bottom: 0.15rem; }
+.tool-tag { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.68rem; font-weight: 700; letter-spacing: 0.05em; }
+.ttfree { background: rgba(34,197,94,0.2); color: #86efac; }
+.ttfreemium { background: rgba(201,147,58,0.2); color: var(--gold-light); }
+.tool-desc { font-size: 0.82rem; color: var(--w70); line-height: 1.5; margin-bottom: 0.6rem; }
+.prompt-chip { display: inline-block; background: rgba(201,147,58,0.1); border: 1px solid var(--gold-line); border-radius: 8px; padding: 0.35rem 0.7rem; font-size: 0.77rem; color: var(--w70); margin: 0.2rem 0.2rem 0 0; cursor: pointer; transition: all 0.2s; user-select: none; }
+.prompt-chip:hover { background: rgba(201,147,58,0.2); color: #fff; }
+.prompt-chip.copied { background: rgba(34,197,94,0.2); color: #86efac; border-color: rgba(34,197,94,0.3); }
+.prompt-lbl { font-size: 0.72rem; font-weight: 600; color: var(--gold-light); margin-bottom: 0.35rem; letter-spacing: 0.04em; text-transform: uppercase; }
+.reflect-q { margin-bottom: 1.1rem; }
+.reflect-q label { font-size: 0.85rem; color: var(--w70); font-weight: 500; margin-bottom: 0.4rem; letter-spacing: 0; }
+.summary-box { background: linear-gradient(135deg, rgba(212,0,110,0.1), rgba(201,147,58,0.1)); border: 1px solid var(--gold-line); border-radius: 16px; padding: 1.5rem; margin-bottom: 1.25rem; text-align: center; }
+.summary-box h2 { font-family: 'Playfair Display', serif; font-size: 1.4rem; font-weight: 700; color: var(--gold-light); margin-bottom: 0.5rem; }
+.word-display { font-size: 2rem; font-family: 'Playfair Display', serif; font-weight: 900; background: linear-gradient(135deg, var(--gold-light), var(--fuchsia-soft)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; margin: 0.5rem 0; }
+.save-btn { display: block; width: 100%; background: linear-gradient(135deg, var(--fuchsia), var(--gold)); color: #fff; border: none; border-radius: 12px; padding: 1rem; font-family: 'Playfair Display', serif; font-size: 1rem; font-weight: 700; cursor: pointer; transition: all 0.2s; margin-top: 1.5rem; }
+.save-btn:hover { opacity: 0.9; }
+.next-btn { display: block; width: 100%; background: rgba(201,147,58,0.15); color: var(--gold-light); border: 1px solid var(--gold-line); border-radius: 12px; padding: 0.9rem 1rem; font-family: 'DM Sans', sans-serif; font-size: 0.9rem; font-weight: 700; cursor: pointer; transition: all 0.2s; margin-top: 1rem; text-align: center; }
+.next-btn:hover { background: rgba(201,147,58,0.25); }
+.toast { position: fixed; bottom: 1.5rem; left: 50%; transform: translateX(-50%) translateY(80px); background: #1a0825; border: 1px solid var(--gold); color: var(--gold-light); padding: 0.6rem 1.4rem; border-radius: 999px; font-size: 0.82rem; font-weight: 600; z-index: 999; transition: transform 0.3s ease; pointer-events: none; }
+.toast.show { transform: translateX(-50%) translateY(0); }
+.footer { text-align: center; padding: 2rem 1rem; border-top: 1px solid var(--gold-line); font-size: 0.78rem; color: var(--w40); position: relative; z-index: 1; }
+.footer strong { color: var(--gold-light); }
+.viz-wrap { max-width: 600px; margin: 0 auto; padding: 1.5rem 1rem 3rem; position: relative; z-index: 1; }
+.viz-step-bar { display: flex; gap: 6px; margin-bottom: 2rem; }
+.viz-dot { flex: 1; height: 4px; border-radius: 2px; background: var(--w15); transition: background 0.4s; }
+.viz-dot.vdone { background: #7F77DD; }
+.viz-dot.vactive { background: var(--fuchsia); }
+.vsection { display: none; }
+.vsection.vactive { display: block; }
+.viz-phase-lbl { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--w40); margin-bottom: 0.5rem; }
+.viz-headline { font-family: 'Playfair Display', serif; font-size: 1.4rem; font-weight: 700; color: var(--gold-light); line-height: 1.35; margin-bottom: 1rem; }
+.viz-body { font-size: 0.88rem; color: var(--w70); line-height: 1.75; margin-bottom: 1.1rem; }
+.viz-italic { font-size: 0.88rem; font-style: italic; color: var(--w70); line-height: 1.8; border-left: 3px solid var(--fuchsia); padding-left: 1rem; margin-bottom: 1.25rem; border-radius: 0; }
+.viz-q-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 1.1rem; }
+.viz-qcard { background: var(--w08); border: 1px solid var(--gold-line); border-radius: 10px; padding: 0.75rem; font-size: 0.8rem; color: var(--w70); line-height: 1.5; }
+.viz-qcard strong { display: block; font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--gold-light); margin-bottom: 4px; }
+.viz-word-wrap input { width: 100%; background: var(--w08); border: 1px solid var(--gold-line); border-radius: 12px; padding: 0.85rem 1rem; font-family: 'Playfair Display', serif; font-size: 1.6rem; font-weight: 700; color: var(--gold-light); text-align: center; outline: none; letter-spacing: 0.04em; margin-bottom: 1.25rem; }
+.viz-word-wrap input::placeholder { color: var(--w40); font-size: 1rem; font-family: 'DM Sans', sans-serif; font-weight: 400; letter-spacing: 0; }
+.viz-word-wrap input:focus { border-color: var(--gold); }
+.viz-phase-row { display: flex; gap: 8px; margin-bottom: 1rem; }
+.viz-pchip { flex: 1; border-radius: 10px; padding: 0.7rem 0.4rem; text-align: center; font-size: 0.75rem; line-height: 1.4; border: 1px solid var(--w15); background: var(--w08); color: var(--w70); cursor: pointer; transition: all 0.2s; }
+.viz-pchip.vsel-june { background: rgba(212,0,110,0.15); border-color: rgba(212,0,110,0.5); color: #f472b6; }
+.viz-pchip.vsel-july { background: rgba(201,147,58,0.15); border-color: rgba(201,147,58,0.5); color: var(--gold-light); }
+.viz-pchip.vsel-aug  { background: rgba(99,102,241,0.15); border-color: rgba(99,102,241,0.5); color: #a5b4fc; }
+.viz-phase-detail { font-size: 0.83rem; color: var(--w70); line-height: 1.65; margin-bottom: 1rem; min-height: 44px; }
+.viz-ref-item { background: var(--w08); border: 1px solid var(--gold-line); border-radius: 10px; padding: 0.75rem 1rem; font-size: 0.85rem; color: var(--w70); margin-bottom: 0.6rem; line-height: 1.5; }
+.viz-summary { background: var(--plum-card); border: 1px solid var(--gold-line); border-radius: 16px; padding: 1.25rem; margin-bottom: 1.25rem; }
+.viz-sum-word { font-family: 'Playfair Display', serif; font-size: 2rem; font-weight: 900; background: linear-gradient(135deg, var(--gold-light), var(--fuchsia-soft)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; text-align: center; padding: 0.4rem 0; }
+.viz-sum-row { display: flex; gap: 8px; font-size: 0.8rem; padding: 0.5rem 0; border-top: 1px solid var(--w08); }
+.viz-sum-lbl { color: var(--w40); min-width: 90px; flex-shrink: 0; }
+.viz-sum-val { color: var(--w70); flex: 1; }
+.viz-commit-fill { font-size: 0.88rem; color: var(--w70); line-height: 1.7; background: var(--w08); border: 1px solid var(--gold-line); border-radius: 10px; padding: 0.9rem 1rem; margin-bottom: 1rem; }
+.viz-commit-fill .fill-a { color: var(--fuchsia-soft); font-weight: 600; }
+.viz-commit-fill .fill-b { color: var(--gold-light); font-weight: 600; }
+.vbtn-row { display: flex; gap: 10px; margin-top: 0.5rem; }
+.vbtn-primary { flex: 1; background: linear-gradient(135deg, var(--fuchsia), #8B5CF6); color: #fff; border: none; border-radius: 10px; padding: 0.75rem 1rem; font-family: 'DM Sans', sans-serif; font-size: 0.88rem; font-weight: 700; cursor: pointer; transition: opacity 0.2s; }
+.vbtn-primary:hover { opacity: 0.88; }
+.vbtn-secondary { background: var(--w08); color: var(--w70); border: 1px solid var(--w15); border-radius: 10px; padding: 0.75rem 1rem; font-family: 'DM Sans', sans-serif; font-size: 0.88rem; cursor: pointer; transition: background 0.2s; }
+.vbtn-secondary:hover { background: var(--w15); }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; }
+.rhythm-box { border-radius: 12px; padding: 1rem; }
+.rb-hi { background: rgba(212,0,110,0.08); border: 1px solid rgba(212,0,110,0.2); }
+.rb-lo { background: rgba(201,147,58,0.08); border: 1px solid var(--gold-line); }
+.rb-label { font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 0.5rem; }
+.rb-hi .rb-label { color: #f472b6; } .rb-lo .rb-label { color: var(--gold-light); }
+.rb-items { font-size: 0.8rem; color: var(--w70); line-height: 1.7; }
+</style>
+</head>
+<body>
+
+<div class="tab-nav" id="tab-nav"></div>
+
+<div id="panel-welcome" class="panel">
+  <div class="hero">
+    <div class="hero-crown">👑</div>
+    <h1>Summer CEO<br>Workbook 2026</h1>
+    <p class="hero-sub">Time-Savvy Mom Lounge · Summer Fun Pass</p>
+    <div class="phase-bar">
+      <span class="phase-pill pp-june">☠️ June — The Breakup</span>
+      <span class="phase-pill pp-july">✨ July — The Glow Up</span>
+      <span class="phase-pill pp-aug">🚀 August — Dream Speed</span>
+    </div>
+  </div>
+  <div class="sw">
+    <div class="card">
+      <div class="card-title">✨ Welcome, CEO Queen</div>
+      <p class="card-sub">This summer is not about doing it all. It's about doing what matters in the time and energy you actually have — and building something real while your kids are home.</p>
+      <p class="card-sub">Three phases. Three months. One version of you that doesn't white-knuckle through summer and emerge in September with nothing to show for it.</p>
+    </div>
+    <div class="card">
+      <div class="card-title">🌟 Your Summer Word</div>
+      <p class="card-sub">Pick ONE word that captures how you want this summer to feel. (Examples: spacious, momentum, ease, lit, bold, grounded)</p>
+      <label>My Summer Word</label>
+      <input type="text" id="summer-word" placeholder="e.g. Momentum">
+      <label>Why this word?</label>
+      <textarea rows="3" id="summer-word-why" placeholder="This word matters to me because..."></textarea>
+    </div>
+    <div class="card">
+      <div class="card-title">🔥 Permission Slip</div>
+      <div style="background:rgba(212,0,110,0.08);border:1px solid rgba(212,0,110,0.2);border-radius:12px;padding:1rem;font-size:0.88rem;color:var(--w70);line-height:1.8">
+        I don't need to earn my rest.<br>
+        I don't need to run everything perfectly.<br>
+        I am allowed to design my summer around how I want to feel.<br>
+        <span style="color:var(--gold-light);font-weight:600">This summer, I choose momentum over perfection. 💜</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-title">📋 Lock These Into Your Calendar NOW</div>
+      <div style="display:flex;flex-direction:column;gap:0.5rem">
+        <div style="background:rgba(212,0,110,0.08);border:1px solid rgba(212,0,110,0.2);border-radius:10px;padding:0.75rem 1rem;font-size:0.85rem;color:var(--w70)">📅 <strong style="color:#f472b6">Fridays 10am CT</strong> — Planning Party</div>
+        <div style="background:var(--w08);border:1px solid var(--w15);border-radius:10px;padding:0.75rem 1rem;font-size:0.85rem;color:var(--w70)">💪 <strong style="color:var(--gold-light)">Mondays</strong> — Get Sh*t Done Co-Working</div>
+        <div style="background:var(--w08);border:1px solid var(--w15);border-radius:10px;padding:0.75rem 1rem;font-size:0.85rem;color:var(--w70)">💎 <strong style="color:var(--gold-light)">Monthly</strong> — VIP Day (AI + hot seats + coaching)</div>
+        <div style="background:var(--w08);border:1px solid var(--w15);border-radius:10px;padding:0.75rem 1rem;font-size:0.85rem;color:var(--w70)">📣 <strong style="color:var(--gold-light)">Monthly</strong> — Content + Biz Planning Session</div>
+      </div>
+    </div>
+    <button class="next-btn" onclick="goTo('phases')">Next: Explore the 3 Phases →</button>
+  </div>
+</div>
+
+<div id="panel-phases" class="panel">
+  <div class="sw">
+    <div class="card">
+      <div class="card-title">☀️ Your Summer Transformation Arc</div>
+      <p class="card-sub">Three phases. Three months. By September — while everyone else is doing their annual "fresh start" — you'll already be three months ahead.</p>
+    </div>
+    <div class="phase-card pc-june">
+      <div class="phase-label">☠️ June — The Breakup</div>
+      <p class="phase-desc" style="margin-bottom:0.75rem">We are ending your relationship with chaos. Purging what doesn't work. Building your AI foundations. You will feel lighter by the end of this month than you have in years.</p>
+      <div style="font-size:0.8rem;font-weight:700;color:#f472b6;margin-bottom:0.4rem">JUNE FOCUS</div>
+      <div style="font-size:0.82rem;color:var(--w70);line-height:1.7">• Audit your time — find the Chaos Tax<br>• Set up your AI tools and custom GPTs<br>• Build your weekly CEO schedule<br>• Batch your first week of content with AI<br>• Define your ONE summer revenue goal</div>
+    </div>
+    <div class="phase-card pc-july">
+      <div class="phase-label">✨ July — The Glow Up</div>
+      <p class="phase-desc" style="margin-bottom:0.75rem">This is where it starts clicking. Systems running. Mental load dropping. You start to feel like the CEO you actually are.</p>
+      <div style="font-size:0.8rem;font-weight:700;color:var(--gold-light);margin-bottom:0.4rem">JULY FOCUS</div>
+      <div style="font-size:0.82rem;color:var(--w70);line-height:1.7">• Implement your first full AI system<br>• Midpoint revenue check<br>• Build or refine one offer<br>• Map your Q4 content outline<br>• Take one full CEO strategy day</div>
+    </div>
+    <div class="phase-card pc-aug">
+      <div class="phase-label">🚀 August — Dream Speed</div>
+      <p class="phase-desc" style="margin-bottom:0.75rem">Moving fast. Q4 ready. Nothing left on the table. This is the month you didn't think was possible.</p>
+      <div style="font-size:0.8rem;font-weight:700;color:#a5b4fc;margin-bottom:0.4rem">AUGUST FOCUS</div>
+      <div style="font-size:0.82rem;color:var(--w70);line-height:1.7">• Complete your Q4 business plan<br>• Launch or re-launch one offer<br>• Build your fall content batch<br>• Celebrate publicly — post your wins<br>• Lock in your September momentum plan</div>
+    </div>
+    <div class="card">
+      <div class="card-title">📝 Your Summer Vision</div>
+      <label>By September 1st, I want to be celebrating...</label>
+      <textarea rows="3" id="success-vision" placeholder="Be specific and honest. What would make this summer feel like a real win?"></textarea>
+      <label>The ONE thing that would change everything this summer is...</label>
+      <textarea rows="2" id="one-thing" placeholder="What's the needle-mover?"></textarea>
+    </div>
+    <button class="next-btn" onclick="goTo('goals')">Next: Build Your Goals →</button>
+  </div>
+</div>
+
+<div id="panel-goals" class="panel">
+  <div class="sw">
+    <div class="card"><div class="card-title">🎯 Summer Goal Builder</div><p class="card-sub">One business goal + one personal goal per phase. Keep it specific. Keep it real.</p></div>
+    <div class="card">
+      <div class="card-title" style="color:#f472b6">☠️ June — The Breakup</div>
+      <label>My #1 Business Goal for June</label>
+      <input type="text" id="goal-biz-june" placeholder="e.g. Set up my AI content system and batch 4 weeks of posts">
+      <label>My #1 Personal Goal for June</label>
+      <input type="text" id="goal-personal-june" placeholder="e.g. Be fully present at least 2 evenings a week with no phone">
+      <label>June is a win if I...</label>
+      <textarea rows="2" id="win-june" placeholder=""></textarea>
+    </div>
+    <div class="card">
+      <div class="card-title" style="color:var(--gold-light)">✨ July — The Glow Up</div>
+      <label>My #1 Business Goal for July</label>
+      <input type="text" id="goal-biz-july" placeholder="e.g. Hit my revenue goal from one offer">
+      <label>My #1 Personal Goal for July</label>
+      <input type="text" id="goal-personal-july" placeholder="e.g. Complete 2 activities from the family bucket list">
+      <label>July is a win if I...</label>
+      <textarea rows="2" id="win-july" placeholder=""></textarea>
+    </div>
+    <div class="card">
+      <div class="card-title" style="color:#a5b4fc">🚀 August — Dream Speed</div>
+      <label>My #1 Business Goal for August</label>
+      <input type="text" id="goal-biz-aug" placeholder="e.g. Q4 fully planned and one fall offer ready to launch">
+      <label>My #1 Personal Goal for August</label>
+      <input type="text" id="goal-personal-aug" placeholder="e.g. Finish summer feeling proud, not burned out">
+      <label>August is a win if I...</label>
+      <textarea rows="2" id="win-aug" placeholder=""></textarea>
+    </div>
+    <div class="card">
+      <div class="card-title">💰 Revenue Goal</div>
+      <label>My total revenue goal for June–August</label>
+      <input type="text" id="revenue-goal" placeholder="e.g. $5,000">
+      <label>The offer I'm leading with this summer</label>
+      <input type="text" id="lead-offer" placeholder="e.g. Time-Savvy Mom Lounge at $77/month">
+      <label>How many new members/clients do I need?</label>
+      <input type="text" id="clients-needed" placeholder="e.g. 5 new Lounge members">
+    </div>
+    <button class="next-btn" onclick="goTo('snapshot')">Next: Take Your Snapshot →</button>
+  </div>
+</div>
+
+<div id="panel-snapshot" class="panel">
+  <div class="sw">
+    <div class="card"><div class="card-title">📊 Summer Snapshot</div><p class="card-sub">Rate yourself 1–10. No shame. Just awareness. You'll come back to this in August and see how much shifted.</p></div>
+    <div class="card" id="scales-card"></div>
+    <div class="card">
+      <div class="card-title">🧠 Clear the Mental Clutter</div>
+      <label>I keep telling myself...</label><textarea rows="2" id="mental1" placeholder="The story running on repeat..."></textarea>
+      <label>I feel stuck because...</label><textarea rows="2" id="mental2" placeholder=""></textarea>
+      <label>What overwhelms me most is...</label><textarea rows="2" id="mental3" placeholder=""></textarea>
+      <label>If I could wave a magic wand this summer, I'd want...</label><textarea rows="2" id="mental4" placeholder=""></textarea>
+    </div>
+    <button class="next-btn" onclick="goTo('actionplan')">Next: Build Your Action Plan →</button>
+  </div>
+</div>
+
+<div id="panel-actionplan" class="panel">
+  <div class="sw">
+    <div class="card"><div class="card-title">⚡ Your Summer Action Plan</div><p class="card-sub">Tap each step to check it off as you complete it.</p></div>
+    <div class="card"><div class="card-title" style="color:#f472b6">☠️ June — First 30 Days</div><div id="june-steps"></div></div>
+    <div class="card"><div class="card-title" style="color:var(--gold-light)">✨ July — Next 30 Days</div><div id="july-steps"></div></div>
+    <div class="card"><div class="card-title" style="color:#a5b4fc">🚀 August — Final Push</div><div id="aug-steps"></div></div>
+    <div class="card">
+      <div class="card-title">📝 My Custom Next Steps</div>
+      <label>This week my single most important action is...</label>
+      <textarea rows="2" id="next-action" placeholder="Be specific. What, by when?"></textarea>
+      <label>What would make this summer impossible to ignore come September?</label>
+      <textarea rows="2" id="september-moment" placeholder="The moment I want to look back on is..."></textarea>
+    </div>
+    <button class="next-btn" onclick="goTo('dmo')">Next: Set Your Daily DMO →</button>
+  </div>
+</div>
+
+<div id="panel-dmo" class="panel">
+  <div class="sw">
+    <div class="card"><div class="card-title">🔁 Daily CEO Rhythm</div><p class="card-sub">Hit 3–5 per day. That's it. Designed for summer with kids home.</p></div>
+    <div class="card"><div class="card-title">💼 Business DMO</div><div id="biz-dmo"></div></div>
+    <div class="card"><div class="card-title">🏡 Life + Family DMO</div><div id="life-dmo"></div></div>
+    <div class="card">
+      <div class="card-title">⚡ Energy-Based Planning</div>
+      <div class="grid2">
+        <div class="rhythm-box rb-hi"><div class="rb-label">🔋 High Energy</div><div class="rb-items">Record content or go live<br>Write sales copy<br>Batch content<br>Do a VIP call<br>Build a new system</div></div>
+        <div class="rhythm-box rb-lo"><div class="rb-label">😴 Low Energy</div><div class="rb-items">Brain dump with AI<br>Organize Trello<br>Schedule posts<br>Reply to DMs<br>Admin cleanup</div></div>
+      </div>
+    </div>
+    <button class="next-btn" onclick="goTo('aitools')">Next: Explore AI Tools →</button>
+  </div>
+</div>
+
+<div id="panel-aitools" class="panel">
+  <div class="sw">
+    <div class="card"><div class="card-title">🤖 Your Summer AI Toolkit</div><p class="card-sub">All free or free tier. Tap any prompt chip to copy it straight to your clipboard.</p></div>
+    <div id="tools-list"></div>
+    <div class="card">
+      <div class="card-title">🚀 Martha's Smooth Summer GPT</div>
+      <a href="https://chatgpt.com/g/g-68240a90ce3c8191b847976e713af1f5-smooth-summer-dashboard-assistant" target="_blank" style="display:block;background:linear-gradient(135deg,rgba(212,0,110,0.2),rgba(201,147,58,0.2));border:1px solid rgba(212,0,110,0.4);border-radius:12px;padding:1rem;text-decoration:none;text-align:center">
+        <div style="font-size:1.3rem;margin-bottom:0.3rem">🤖</div>
+        <div style="font-weight:700;color:var(--gold-light);margin-bottom:0.2rem">Smooth Summer Dashboard Assistant</div>
+        <div style="font-size:0.8rem;color:var(--w70)">Your custom AI sidekick — tap to open →</div>
+      </a>
+    </div>
+    <button class="next-btn" onclick="goTo('reflect')">Next: Reflect + Close →</button>
+  </div>
+</div>
+
+<div id="panel-reflect" class="panel">
+  <div class="sw">
+    <div id="reflect-summary" style="display:none" class="summary-box">
+      <h2>Your Summer Word</h2>
+      <div class="word-display" id="reflect-word"></div>
+      <div style="font-size:0.82rem;color:var(--w70)" id="reflect-goal"></div>
+    </div>
+    <div class="card">
+      <div class="card-title">💭 Start of Summer — Answer These Now</div>
+      <div class="reflect-q"><label>1. How do I feel about my business right now?</label><textarea rows="2" id="r1" placeholder="Honest answer only..."></textarea></div>
+      <div class="reflect-q"><label>2. What's currently working, even a little?</label><textarea rows="2" id="r2" placeholder=""></textarea></div>
+      <div class="reflect-q"><label>3. What feels heavy, messy, or unclear?</label><textarea rows="2" id="r3" placeholder=""></textarea></div>
+      <div class="reflect-q"><label>4. What do I want more of this summer — emotionally, financially, energetically?</label><textarea rows="2" id="r4" placeholder=""></textarea></div>
+      <div class="reflect-q"><label>5. What do I want to stop tolerating or overcomplicating?</label><textarea rows="2" id="r5" placeholder=""></textarea></div>
+      <div class="reflect-q"><label>6. What kind of support would help me stay consistent without pressure?</label><textarea rows="2" id="r6" placeholder=""></textarea></div>
+    </div>
+    <div class="card" style="border-color:rgba(212,0,110,0.3)">
+      <div class="card-title" style="color:#f472b6">🎉 End of Summer — Come Back in August</div>
+      <p class="card-sub">Leave this blank now. Return September 1st.</p>
+      <div class="reflect-q"><label>What surprised me most about this summer?</label><textarea rows="2" id="re1" placeholder="Fill this in when summer ends..."></textarea></div>
+      <div class="reflect-q"><label>What am I proud of — or proud I did NOT do?</label><textarea rows="2" id="re2" placeholder=""></textarea></div>
+      <div class="reflect-q"><label>What systems or rhythms helped me feel supported?</label><textarea rows="2" id="re3" placeholder=""></textarea></div>
+      <div class="reflect-q"><label>What proof do I have that momentum matters more than perfection?</label><textarea rows="2" id="re4" placeholder=""></textarea></div>
+    </div>
+    <button class="save-btn" onclick="showToast('Your answers are saved for this session 💜')">💜 Save My Work</button>
+  </div>
+</div>
+
+<div id="panel-visualize" class="panel">
+  <div class="viz-wrap">
+    <div class="viz-step-bar" id="viz-bar"></div>
+
+    <div class="vsection vactive" id="vs0">
+      <div class="viz-phase-lbl">Guided Visualization</div>
+      <div class="viz-headline">Your perfect summer is already inside you.</div>
+      <p class="viz-body">This is a 7-step guided visualization. No right answers. No pressure. Just a few quiet minutes to get clear on what you actually want this season to feel like — before the chaos starts.</p>
+      <p class="viz-body">Find a comfortable spot. Take a breath. Let's build your summer from the inside out.</p>
+      <div class="vbtn-row"><button class="vbtn-primary" onclick="vnext()">Start the visualization →</button></div>
+    </div>
+
+    <div class="vsection" id="vs1">
+      <div class="viz-phase-lbl">Step 1 of 6 — Breathe in</div>
+      <div class="viz-headline">Close your eyes for a moment.</div>
+      <p class="viz-body">Imagine it's a Tuesday morning in July. The kids are still asleep or occupied. The house is quiet. You have coffee. No one needs anything yet.</p>
+      <div class="viz-italic">What does the air feel like?<br>What do you hear?<br>How does your body feel in that moment?</div>
+      <p class="viz-body">That feeling — that's what we're building toward. Not a to-do list. A feeling.</p>
+      <textarea rows="3" id="vt1" placeholder="Describe what you see, feel, hear in that moment..."></textarea>
+      <div class="vbtn-row"><button class="vbtn-secondary" onclick="vprev()">Back</button><button class="vbtn-primary" onclick="vnext()">Continue →</button></div>
+    </div>
+
+    <div class="vsection" id="vs2">
+      <div class="viz-phase-lbl">Step 2 of 6 — Your summer word</div>
+      <div class="viz-headline">If this summer had one word, what would it be?</div>
+      <p class="viz-body">Not what you think it should be. What you actually want. This word becomes your filter — your permission slip and your north star all at once.</p>
+      <div class="viz-q-grid">
+        <div class="viz-qcard"><strong>Examples</strong>Spacious · Momentum · Ease · Bold · Grounded · Lit · Free · Focused</div>
+        <div class="viz-qcard"><strong>Ask yourself</strong>If someone described your summer in one word come September, what would you want them to say?</div>
+      </div>
+      <div class="viz-word-wrap"><input type="text" id="viz-word" placeholder="Type your word here" oninput="syncVizWord()"></div>
+      <div class="vbtn-row"><button class="vbtn-secondary" onclick="vprev()">Back</button><button class="vbtn-primary" onclick="vnext()">This is my word →</button></div>
+    </div>
+
+    <div class="vsection" id="vs3">
+      <div class="viz-phase-lbl">Step 3 of 6 — Your summer arc</div>
+      <div class="viz-headline">Three months. Three versions of you.</div>
+      <p class="viz-body">Tap each phase to explore what it means — then write what the arc means for you personally.</p>
+      <div class="viz-phase-row">
+        <div class="viz-pchip" id="vpc-june" onclick="vselectPhase('june')">☠️<br><strong>June</strong><br>The Breakup</div>
+        <div class="viz-pchip" id="vpc-july" onclick="vselectPhase('july')">✨<br><strong>July</strong><br>The Glow Up</div>
+        <div class="viz-pchip" id="vpc-aug"  onclick="vselectPhase('aug')">🚀<br><strong>August</strong><br>Dream Speed</div>
+      </div>
+      <div class="viz-phase-detail" id="viz-phase-detail"></div>
+      <textarea rows="3" id="vt3" placeholder="What does this summer arc mean for you personally?"></textarea>
+      <div class="vbtn-row"><button class="vbtn-secondary" onclick="vprev()">Back</button><button class="vbtn-primary" onclick="vnext()">Continue →</button></div>
+    </div>
+
+    <div class="vsection" id="vs4">
+      <div class="viz-phase-lbl">Step 4 of 6 — The Tuesday Afternoon</div>
+      <div class="viz-headline">You left a career to be present. But are you?</div>
+      <div class="viz-italic">"She just wants to breathe on a Tuesday afternoon without feeling guilty about it."</div>
+      <p class="viz-body">What would it feel like to close the laptop at 2pm on a random Tuesday — not because everything is done, but because you built a business that doesn't require you to sacrifice your kids' summer to run it?</p>
+      <textarea rows="3" id="vt4" placeholder="What does that Tuesday afternoon actually look like for you?"></textarea>
+      <div class="vbtn-row"><button class="vbtn-secondary" onclick="vprev()">Back</button><button class="vbtn-primary" onclick="vnext()">Continue →</button></div>
+    </div>
+
+    <div class="vsection" id="vs5">
+      <div class="viz-phase-lbl">Step 5 of 6 — September you</div>
+      <div class="viz-headline">Fast forward to September 1st.</div>
+      <p class="viz-body">The kids go back to school. You sit down at your desk with your coffee. You look back at the summer.</p>
+      <div class="viz-italic">What did you build?<br>What did you let go of?<br>How do you feel in your body?<br>What are you proud of?</div>
+      <textarea rows="4" id="vt5" placeholder="Write what September-you is celebrating..."></textarea>
+      <div class="vbtn-row"><button class="vbtn-secondary" onclick="vprev()">Back</button><button class="vbtn-primary" onclick="vnext()">Almost there →</button></div>
+    </div>
+
+    <div class="vsection" id="vs6">
+      <div class="viz-phase-lbl">Step 6 of 6 — Your commitment</div>
+      <div class="viz-headline">One sentence. Your whole summer.</div>
+      <div class="viz-commit-fill">This summer I am done with <span class="fill-a" id="vfill-a">_____</span> and ready for <span class="fill-b" id="vfill-b">_____</span>.</div>
+      <textarea rows="2" id="vt6a" placeholder="I am done with... (what are you leaving behind?)" oninput="vupdateFills()"></textarea>
+      <textarea rows="2" id="vt6b" placeholder="And ready for... (what are you stepping into?)" oninput="vupdateFills()"></textarea>
+      <div class="vbtn-row"><button class="vbtn-secondary" onclick="vprev()">Back</button><button class="vbtn-primary" onclick="vnext()">See my summer vision →</button></div>
+    </div>
+
+    <div class="vsection" id="vs7">
+      <div class="viz-phase-lbl">Your Summer Vision</div>
+      <div class="viz-headline">This is what you're building toward.</div>
+      <div class="viz-summary" id="viz-summary">
+        <div style="font-size:0.7rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:var(--w40);margin-bottom:2px">My summer word</div>
+        <div class="viz-sum-word" id="vsum-word">—</div>
+        <div class="viz-sum-row"><span class="viz-sum-lbl">My vision</span><span class="viz-sum-val" id="vsum-morning">—</span></div>
+        <div class="viz-sum-row"><span class="viz-sum-lbl">My arc</span><span class="viz-sum-val" id="vsum-arc">—</span></div>
+        <div class="viz-sum-row"><span class="viz-sum-lbl">My Tuesday</span><span class="viz-sum-val" id="vsum-tuesday">—</span></div>
+        <div class="viz-sum-row"><span class="viz-sum-lbl">September win</span><span class="viz-sum-val" id="vsum-sept">—</span></div>
+        <div class="viz-sum-row"><span class="viz-sum-lbl">My commitment</span><span class="viz-sum-val" id="vsum-commit">—</span></div>
+      </div>
+      <div class="viz-ref-item">Take a screenshot. Drop it in The Lounge. This is your anchor for the whole summer.</div>
+      <div class="viz-ref-item">Every time you feel scattered — come back to your word. Come back to your Tuesday. Come back to September-you cheering.</div>
+      <div class="vbtn-row">
+        <button class="vbtn-secondary" onclick="vprev()">Back</button>
+        <button class="vbtn-primary" onclick="goTo('welcome')">Go to my workbook →</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="footer">
+  <p>Created by <strong>Martha Brown</strong> · The Time-Savvy Mom</p>
+  <p style="margin-top:4px;font-style:italic;color:rgba(201,147,58,0.4)">"Your goals aren't too big. Your week is too manual."</p>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+// ===== CONFIG =====
+const TABS = [
+  { id: 'visualize',  label: '✨ Visualize' },
+  { id: 'welcome',    label: '👑 Welcome' },
+  { id: 'phases',     label: '☀️ 3 Phases' },
+  { id: 'goals',      label: '🎯 Goals' },
+  { id: 'snapshot',   label: '📊 Snapshot' },
+  { id: 'actionplan', label: '⚡ Action Plan' },
+  { id: 'dmo',        label: '🔁 DMO' },
+  { id: 'aitools',    label: '🤖 AI Tools' },
+  { id: 'reflect',    label: '🪞 Reflect' }
+];
+
+const SCALES = [
+  { id: 'mental',     label: '🧠 Mental Load',     sub: 'How overwhelmed do I feel daily?' },
+  { id: 'time',       label: '📅 Time + Schedule', sub: 'How aligned is my day with my priorities?' },
+  { id: 'money',      label: '💰 Money Flow',       sub: 'How confident am I about income?' },
+  { id: 'visibility', label: '📣 Visibility',       sub: 'How consistently am I showing up online?' },
+  { id: 'offer',      label: '📈 Offer Clarity',    sub: 'How clear am I about what I am selling?' },
+  { id: 'systems',    label: '🛠 Systems',          sub: 'How supported am I by tools and workflows?' },
+  { id: 'selfcare',   label: '🧘 Self-Care',        sub: 'How often do I make time for my wellbeing?' },
+  { id: 'family',     label: '👧 Family Rhythm',    sub: 'How connected do I feel with my family?' }
+];
+
+const JUNE_STEPS = [
+  { t: 'Complete this workbook', d: 'Fill out every tab. Post your summer word in The Lounge.' },
+  { t: 'Add all Lounge events to your calendar', d: 'Planning Party Fridays, co-working Mondays, monthly VIP Day.' },
+  { t: 'Run your Chaos Tax audit', d: 'Identify the 5 tasks stealing the most time this week.' },
+  { t: 'Set up your first AI tool or custom GPT', d: 'Pick one from Section 16 in the Lounge. Use it today.' },
+  { t: 'Batch one week of content using AI', d: 'Goal: 30 minutes, 5 posts, done.' },
+  { t: 'Define your ONE summer offer', d: 'One thing. One audience. One outcome. Write it in Goals.' },
+  { t: 'Attend your first Friday Planning Party', d: 'Show up. Do the work. Start the habit.' }
+];
+const JULY_STEPS = [
+  { t: 'Do your midpoint revenue check', d: 'Are you on track? What needs to shift?' },
+  { t: 'Attend the monthly VIP Day', d: 'This is where the systems click. Do not skip it.' },
+  { t: 'Implement one new AI system end-to-end', d: 'Not just a prompt — a full workflow you repeat weekly.' },
+  { t: 'Build or refine one offer', d: 'Polish what is working. Kill what is not.' },
+  { t: 'Map your Q4 content outline', d: 'August is too late to start. Do it now.' },
+  { t: 'Take one full CEO strategy day', d: 'No tasks. Just thinking, planning, and vision.' }
+];
+const AUG_STEPS = [
+  { t: 'Attend the Quarterly Reset', d: 'Zoom out. Realign. Accelerate.' },
+  { t: 'Complete your Q4 business plan', d: 'Offers, launches, content, revenue goal. All of it.' },
+  { t: 'Launch or re-launch one offer before September', d: 'Do not let summer end without a sale.' },
+  { t: 'Write your summer wins post', d: 'Celebrate publicly. This is visibility AND proof.' },
+  { t: 'Build your fall content batch in one session', d: 'September should be planned before August ends.' },
+  { t: 'Commit to your fall weekly rhythm', d: 'Lock in Monday co-working and Friday Planning Party.' }
+];
+const BIZ_DMO = [
+  { e: '💰', l: 'Offer Action — post, follow up, or tweak a sales page' },
+  { e: '👀', l: 'Be Seen — reel, story, post, or go live' },
+  { e: '💬', l: 'Connection — DM a lead or cheer someone on in the Lounge' },
+  { e: '🤖', l: 'AI Task — use one prompt to save 30 minutes today' },
+  { e: '📋', l: 'Admin — one small task off the list' }
+];
+const LIFE_DMO = [
+  { e: '🧘', l: 'Self-Care — walk, water, stretch, or breathe for 10 minutes' },
+  { e: '👧', l: 'Kid Touchpoint — intentional connection, not just reacting' },
+  { e: '🌙', l: 'Evening Wind-Down — close the laptop, gratitude moment' },
+  { e: '🔄', l: 'Weekly Reset — Sunday plan so Monday does not own you' },
+  { e: '💜', l: 'One Fun Thing — joy is also a business strategy' }
+];
+const TOOLS = [
+  { icon:'💬', name:'ChatGPT (Free)', tag:'ttfree', tagLabel:'✓ FREE',
+    desc:'Your primary AI writing and brainstorming partner. Content, email copy, planning, kids activities, meal planning — all of it.',
+    prompts:['Write 5 Facebook posts selling my membership softly','Give me a summer weekly rhythm for a work-at-home mom','Plan a week of DIY camp with themed days and quiet play','Batch 30 days of content from one topic','Write a re-engagement DM that does not feel salesy'] },
+  { icon:'🤖', name:'Claude (Free)', tag:'ttfree', tagLabel:'✓ FREE',
+    desc:'Exceptional for long-form writing, strategy, and systems thinking. Email sequences, workbooks, offer copy, planning frameworks.',
+    prompts:['Build me a 4-week content plan for my membership','Write a 5-email welcome sequence for new members','Create a simple system for client onboarding','Turn these bullet points into a sales page','Write my bio in a bold warm no-fluff voice'] },
+  { icon:'🎨', name:'Canva AI (Free tier)', tag:'ttfreemium', tagLabel:'◑ FREE TIER',
+    desc:'Create graphics, carousels, reel covers, and PDFs in your brand colors. Magic Write generates copy inside your designs.',
+    prompts:['Create a summer content carousel for Instagram','Design a lead magnet cover in plum and gold','Make a weekly schedule graphic for my audience'] },
+  { icon:'📋', name:'Trello + AI (Free)', tag:'ttfree', tagLabel:'✓ FREE',
+    desc:'Your command center for biz systems. Use AI to build your Trello board structure and map out your entire launch.',
+    prompts:['Build me a Trello board for a summer membership launch','Create a content calendar board with weekly columns','Give me a CEO weekly review checklist for Trello'] },
+  { icon:'🎬', name:'CapCut AI (Free)', tag:'ttfree', tagLabel:'✓ FREE',
+    desc:'Auto-captions, background removal, and script-to-video. The fastest way to edit a reel without a video editor.',
+    prompts:['Write a 30-second reel script about mom CEO burnout','Give me 5 trending hooks for a talking head reel','Write a before and after reel script for my AI offer'] },
+  { icon:'📱', name:'Meta AI (Free — inside FB/IG)', tag:'ttfree', tagLabel:'✓ FREE',
+    desc:'Built directly into your Facebook and Instagram apps. Brainstorm post ideas, draft captions, and research your audience.',
+    prompts:['Write a Facebook post about summer productivity for moms','Give me 10 caption hooks about working from home with kids','What questions do ambitious moms ask about AI tools?'] },
+  { icon:'🔍', name:'Perplexity AI (Free)', tag:'ttfree', tagLabel:'✓ FREE',
+    desc:'AI-powered research with real sources. Research your audience, find content angles, get current info with citations.',
+    prompts:['What are the top struggles of moms running online businesses?','What content formats perform best on Facebook this year?','What are women in business searching for this summer?'] }
+];
+
+// ===== STATE =====
+const S = {};
+
+// ===== NAV =====
+function buildNav() {
+  const nav = document.getElementById('tab-nav');
+  TABS.forEach(t => {
+    const btn = document.createElement('button');
+    btn.className = 'nav-btn' + (t.id === 'visualize' ? ' active' : '');
+    btn.textContent = t.label;
+    btn.setAttribute('data-tab', t.id);
+    btn.onclick = function() { goTo(t.id); };
+    nav.appendChild(btn);
+  });
+}
+
+function goTo(id) {
+  TABS.forEach(t => {
+    document.getElementById('panel-' + t.id).style.display = 'none';
+  });
+  document.getElementById('panel-' + id).style.display = 'block';
+  document.querySelectorAll('.nav-btn').forEach(b => {
+    b.classList.toggle('active', b.getAttribute('data-tab') === id);
+  });
+  window.scrollTo({ top: 0 });
+  updateReflect();
+}
+
+// ===== RENDERS =====
+function buildScales() {
+  const c = document.getElementById('scales-card');
+  c.innerHTML = '<div class="card-title">📊 Rate Yourself 1–10</div>' +
+    SCALES.map(s => `
+      <div class="scale-row">
+        <div class="scale-lr">
+          <span class="scale-name">${s.label}<br><span style="font-size:0.72rem;color:var(--w40);font-weight:400">${s.sub}</span></span>
+          <span class="scale-val" id="sv_${s.id}">5</span>
+        </div>
+        <input type="range" min="1" max="10" value="5" oninput="document.getElementById('sv_${s.id}').textContent=this.value">
+      </div>`).join('');
+}
+
+function buildSteps(cid, steps, prefix) {
+  document.getElementById(cid).innerHTML = steps.map((s, i) =>
+    `<div class="action-step" id="${prefix}_${i}" onclick="toggleStep('${prefix}',${i})">
+      <div class="step-num">${i+1}</div>
+      <div><div class="step-title">${s.t}</div><div class="step-detail">${s.d}</div></div>
+    </div>`).join('');
+}
+
+function toggleStep(prefix, i) {
+  const key = prefix+'_'+i;
+  S[key] = !S[key];
+  const el = document.getElementById(key);
+  el.classList.toggle('done-step', S[key]);
+  el.querySelector('.step-num').textContent = S[key] ? '✓' : (i+1);
+}
+
+function buildDMO(cid, items, prefix) {
+  document.getElementById(cid).innerHTML = items.map((item, i) =>
+    `<div class="dmo-item" id="${prefix}_${i}" onclick="toggleDMO('${prefix}',${i})">
+      <span style="font-size:1.1rem">${item.e}</span>
+      <div class="dmo-check" id="${prefix}_chk_${i}"></div>
+      <span class="dmo-label">${item.l}</span>
+    </div>`).join('');
+}
+
+function toggleDMO(prefix, i) {
+  const key = prefix+'_'+i;
+  S[key] = !S[key];
+  document.getElementById(key).classList.toggle('dmo-done', S[key]);
+  document.getElementById(prefix+'_chk_'+i).textContent = S[key] ? '✓' : '';
+}
+
+function buildTools() {
+  document.getElementById('tools-list').innerHTML = TOOLS.map((t, ti) => `
+    <div class="tool-card">
+      <div class="tool-header">
+        <span class="tool-icon">${t.icon}</span>
+        <div><div class="tool-name">${t.name}</div><span class="tool-tag ${t.tag}">${t.tagLabel}</span></div>
+      </div>
+      <p class="tool-desc">${t.desc}</p>
+      <div class="prompt-lbl">Tap to copy a prompt</div>
+      ${t.prompts.map((p,pi) => `<span class="prompt-chip" onclick="copyChip(this,'${p.replace(/'/g,"\\'")}',${ti},${pi})">${p}</span>`).join('')}
+    </div>`).join('');
+}
+
+function copyChip(el, text, ti, pi) {
+  navigator.clipboard.writeText(text).then(() => {
+    el.classList.add('copied'); el.textContent = '✓ Copied!';
+    setTimeout(() => { el.classList.remove('copied'); el.textContent = TOOLS[ti].prompts[pi]; }, 2000);
+  }).catch(() => { showToast('Tap & hold to copy: ' + text); });
+}
+
+function updateReflect() {
+  const word = document.getElementById('summer-word') ? document.getElementById('summer-word').value : '';
+  const goal = document.getElementById('goal-biz-june') ? document.getElementById('goal-biz-june').value : '';
+  const box = document.getElementById('reflect-summary');
+  if (word && word.trim()) {
+    box.style.display = 'block';
+    document.getElementById('reflect-word').textContent = word;
+    document.getElementById('reflect-goal').textContent = goal ? 'June Goal: ' + goal : '';
+  } else { box.style.display = 'none'; }
+}
+
+function showToast(msg) {
+  const t = document.getElementById('toast');
+  t.textContent = msg; t.classList.add('show');
+  setTimeout(() => t.classList.remove('show'), 2800);
+}
+
+// ===== INIT =====
+// ===== VISUALIZATION JS =====
+const VTOTAL = 7;
+let vcur = 0;
+const vPhaseDesc = {
+  june: 'June is where you end the relationship with chaos. You purge what does not work, build your AI foundations, and get lighter than you have felt in a long time.',
+  july: 'July is where it clicks. Systems running. Mental load dropping. You start to feel like the CEO you already are instead of the one drowning in details.',
+  aug: 'August is Dream Speed. You are moving fast, Q4 is planned, and you have something to launch. While everyone else is doing a fresh start in September — you are already three months ahead.'
+};
+
+function vbuildBar() {
+  const bar = document.getElementById('viz-bar');
+  if (!bar) return;
+  bar.innerHTML = '';
+  for (let i = 0; i < VTOTAL; i++) {
+    const d = document.createElement('div');
+    d.className = 'viz-dot' + (i < vcur ? ' vdone' : i === vcur ? ' vactive' : '');
+    bar.appendChild(d);
+  }
+}
+function vshow(n) {
+  document.querySelectorAll('.vsection').forEach((s, i) => { s.classList.toggle('vactive', i === n); });
+  vcur = n;
+  vbuildBar();
+  if (n === VTOTAL) vbuildSummary();
+}
+function vnext() { if (vcur < VTOTAL) vshow(vcur + 1); }
+function vprev() { if (vcur > 0) vshow(vcur - 1); }
+function syncVizWord() {
+  const w = document.getElementById('viz-word').value;
+  const sw = document.getElementById('summer-word');
+  if (sw && !sw.value) sw.value = w;
+}
+function vselectPhase(p) {
+  ['june','july','aug'].forEach(x => {
+    document.getElementById('vpc-'+x).className = 'viz-pchip' + (x===p?' vsel-'+x:'');
+  });
+  document.getElementById('viz-phase-detail').textContent = vPhaseDesc[p];
+}
+function vupdateFills() {
+  const a = document.getElementById('vt6a').value.replace(/^i am done with\s*/i,'').trim();
+  const b = document.getElementById('vt6b').value.replace(/^and ready for\s*/i,'').trim();
+  document.getElementById('vfill-a').textContent = a || '_____';
+  document.getElementById('vfill-b').textContent = b || '_____';
+}
+function vtrunc(s, n) { return s && s.trim() ? (s.length > n ? s.substring(0,n)+'...' : s) : '—'; }
+function vbuildSummary() {
+  const w = document.getElementById('viz-word').value;
+  document.getElementById('vsum-word').textContent = w || '—';
+  document.getElementById('vsum-morning').textContent = vtrunc(document.getElementById('vt1').value, 80);
+  document.getElementById('vsum-arc').textContent = vtrunc(document.getElementById('vt3').value, 80);
+  document.getElementById('vsum-tuesday').textContent = vtrunc(document.getElementById('vt4').value, 80);
+  document.getElementById('vsum-sept').textContent = vtrunc(document.getElementById('vt5').value, 80);
+  const a = document.getElementById('vt6a').value; const b = document.getElementById('vt6b').value;
+  document.getElementById('vsum-commit').textContent = (a||b) ? 'Done with: '+vtrunc(a,35)+' / Ready for: '+vtrunc(b,35) : '—';
+  if (w) { const sw = document.getElementById('summer-word'); if (sw && !sw.value) sw.value = w; }
+}
+vbuildBar();
+
+buildNav();
+TABS.forEach(t => {
+  document.getElementById('panel-' + t.id).style.display = t.id === 'visualize' ? 'block' : 'none';
+});
+buildScales();
+buildSteps('june-steps', JUNE_STEPS, 'jstep');
+buildSteps('july-steps', JULY_STEPS, 'lystep');
+buildSteps('aug-steps', AUG_STEPS, 'astep');
+buildDMO('biz-dmo', BIZ_DMO, 'bdmo');
+buildDMO('life-dmo', LIFE_DMO, 'ldmo');
+buildTools();
+</script>
+</body>
+</html>
